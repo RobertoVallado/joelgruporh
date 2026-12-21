@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://joelpacheco-gruporh.robertovallado.dev/sitemap.xml
+Sitemap: https://joeldemerida.com/sitemap.xml

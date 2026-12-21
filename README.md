@@ -1,8 +1,8 @@
-# joelgruporh — Joel Pacheco | Grupo RH
+# Joel Pacheco | Grupo RH
 
-React + TypeScript marketing site for Joel Pacheco / Grupo RH real estate (Mérida, Yucatán).
+Bilingual (Spanish/English) marketing site for Joel Pacheco, a Grupo RH real estate agent in Mérida, Yucatán. It presents active developments with photo galleries, a blog, and contact through Formspree and WhatsApp.
 
-**Live:** https://joelpacheco-gruporh.robertovallado.dev
+**Live:** https://joeldemerida.com
 
 ---
 
@@ -103,10 +103,14 @@ The file is auto-discovered by `import.meta.glob` — no other changes needed, s
 All UI strings → `src/config/locales/{es,en}/translation.json`  
 Blog post bilingual content → inside each post JSON (`content_es`, `content_en`)
 
-## DNS
+## Domain
 
-Add a CNAME record at your registrar:
-```
-joelpacheco-gruporh  →  robertovallado.github.io
-```
-Then enable GitHub Pages (Settings → Pages → Deploy from branch → `gh-pages`).
+The site is served at `joeldemerida.com` through GitHub Pages (Settings → Pages → Deploy from branch → `gh-pages`).
+
+The domain is set in three places, which must match:
+
+- `public/CNAME` (copied into every deploy; if it differs, a deploy switches the live domain)
+- `SITE_URL` in `src/config/site.ts` (canonical URLs, Open Graph, JSON-LD)
+- `SITE_URL` in `vite.config.ts` and the `Sitemap:` line in `public/robots.txt`
+
+At the registrar, the domain has the four GitHub Pages A records (`185.199.108.153` to `185.199.111.153`).

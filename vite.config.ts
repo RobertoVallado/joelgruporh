@@ -4,7 +4,7 @@ import sitemap from 'vite-plugin-sitemap'
 import { readdirSync } from 'fs'
 import { join } from 'path'
 
-const SITE_URL = 'https://joelpacheco-gruporh.robertovallado.dev'
+const SITE_URL = 'https://joeldemerida.com'
 const LANGS = ['es', 'en']
 const SECTION_SLUGS = ['nosotros', 'garantias', 'desarrollos', 'contacto']
 const DESARROLLO_SLUGS = ['gran-verona', 'playa-clara', 'playar', 'cal-canto', 'rhevo']

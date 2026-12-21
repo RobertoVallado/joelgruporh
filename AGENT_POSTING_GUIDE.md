@@ -23,7 +23,7 @@ sitemap.xml                  ← regenerated (all blog URLs included)
 
 ## Slug rules (URL naming)
 
-The slug becomes the public URL: `joelpacheco-gruporh.robertovallado.dev/es/blog/<slug>/`
+The slug becomes the public URL: `joeldemerida.com/es/blog/<slug>/`
 
 | Rule | ✓ Correct | ✗ Wrong |
 |---|---|---|
