@@ -52,7 +52,7 @@ export default function PageSeo({
 
       <meta property="og:type" content={ogType} />
       <meta property="og:url" content={canonicalUrl} />
-      <meta property="og:site_name" content="Grupo RH — Joel Pacheco" />
+      <meta property="og:site_name" content="Grupo RH | Joel Pacheco" />
       <meta property="og:title" content={title} />
       {description && <meta property="og:description" content={description} />}
       <meta property="og:image" content={ogImage} />
